@@ -4,6 +4,8 @@
 
 新增 `yuki-catboy` 像素主题，使用时传入 `?theme=yuki-catboy`。
 
+新增 `bully` 和 `shimeji` 主题，使用时传入 `?theme=bully` 或 `?theme=shimeji`。
+
 ## 使用 Docker
 
 镜像同时支持 `linux/amd64` 和 `linux/arm64`。Docker 会按宿主机架构自动拉取相应镜像。
